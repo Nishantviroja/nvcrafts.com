@@ -5,7 +5,7 @@ export const APPS: App[] = [
   {
     name: 'Arrow Puzzle: Brain Game',
     tagline: 'Tap the arrows in the right order to clear the board.',
-    about: '2,500 calm logic levels, a new Daily Challenge every day and a global leaderboard.',
+    about: '2,500 calm logic levels, a fresh Daily Challenge and a global leaderboard.',
     icon: '/apps/arrowpuzzle.png',
     pkg: 'com.nvcrafts.arrowpuzzle',
     tag: 'Puzzle game',
@@ -17,12 +17,11 @@ export const APPS: App[] = [
     icon: '/apps/naamjap.png',
     pkg: 'com.naam.japcounter',
     tag: 'Lifestyle',
-    note: '10K+ downloads',
   },
   {
     name: 'Sudoku King',
     tagline: 'Easy, medium & hard puzzles.',
-    about: 'Classic sudoku with clean boards, hints and three levels of challenge.',
+    about: 'Classic sudoku with clean boards, smart hints and three levels of play.',
     icon: '/apps/sudoku.jpg',
     pkg: 'com.ai.sudoku',
     tag: 'Puzzle game',
@@ -38,7 +37,7 @@ export const APPS: App[] = [
   {
     name: 'Petal: Period Tracker',
     tagline: 'Know your cycle at a glance.',
-    about: 'Track periods, predict your next cycle and keep notes — simply and privately.',
+    about: 'Track your period, predict your next cycle and keep notes in private.',
     icon: '/apps/petal.jpg',
     pkg: 'com.petal.periodtracker',
     tag: 'Health',
